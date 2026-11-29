@@ -8,7 +8,7 @@ ENV DEFAULTCMD stylelint
 COPY app /app/
 WORKDIR /app/
 ENV PATH "$PATH:/app/bin/"
-RUN yarn install --frozen-lockfile && yarn cache clean
+RUN npm ci --no-cache
 
 WORKDIR /code/
 # Build arguments
